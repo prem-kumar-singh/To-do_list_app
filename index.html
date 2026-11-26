@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="card">
+    <h1>📝 My To-Do List</h1>
+
+    <label class="sr" for="task">New task</label>
+    <input class="input" id="task" maxlength="120"
+      autocomplete="off">
+
+    <button class="add" id="add">＋ Add Task</button>
+
+    <ul id="list" aria-label="Tasks"></ul>
+
+    <div class="row">
+      <button class="complete" id="complete">✓ Complete</button>
+      <button class="delete" id="delete">🗑 Delete</button>
+    </div>
+
+    <p class="stats" id="stats" aria-live="polite"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
